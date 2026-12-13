@@ -22,7 +22,7 @@ marimo edit ili_state_graphs.py
 ```
 <p align="center">
   <a href="https://molab.marimo.io/github/Imtiajur/ILI-state-graphs-for-GNN-forecasting-USA/blob/main/ili_state_graphs.py">
-    <img src="https://marimo.io/molab-shield.svg" alt="Open in molab" height="60">
+    <img src="https://marimo.io/molab-shield.svg" alt="Open in molab" height="100">
   </a>
 </p>
 <p align="center"><b>▶ Click to open and run the notebook in molab</b><br>
