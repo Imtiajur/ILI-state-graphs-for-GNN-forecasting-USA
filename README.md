@@ -27,3 +27,22 @@ marimo edit ili_state_graphs.py
 </p>
 <p align="center"><b>▶ Click to open and run the notebook in molab</b><br>
 (choose <b>Preview ▾ → Server</b> and sign in to run it)</p>
+## Example output
+
+> These figures use **synthetic data** (fake flu waves spreading from Texas), only to show what the notebook produces. Run the notebook in molab to get the real CDC ILINet results.
+
+**Geographic vs functional graph** – blue = 4 nearest states, red = state *i* predicts state *j* one week ahead; darker dots lead more states.
+
+<img src="example_map.png" width="800">
+
+**New York and its related states** – blue = neighbours, red = states that predict New York.
+
+<img src="example_newyork.png" width="800">
+
+**Lagged correlation heatmap** – states ordered west → east.
+
+<img src="example_heatmap.png" width="600">
+
+**Does the relation weaken with distance?**
+
+<img src="example_distance.png" width="600">
