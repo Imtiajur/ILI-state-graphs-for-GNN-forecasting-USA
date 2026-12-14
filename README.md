@@ -1,4 +1,5 @@
 # ILI State Graphs for GNN Forecasting (USA)
+Fork the notebook on Molab and run all 
 
 [![Open in molab](https://marimo.io/molab-shield.svg)](https://molab.marimo.io/github/Imtiajur/ILI-state-graphs-for-GNN-forecasting-USA/blob/main/ili_state_graphs.py)
 
